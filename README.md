@@ -1,2 +1,4 @@
-this is the desktop friend u can pet it, swing it, u can feed it through scroll button if u press it and u can pet it throuh right click 
-this fried also asks what am i doing, tells to  drink water, asks for strech break 
+i created this cute little desktop firend from godot for playground ysws. i downloaded picture from itch.io for ani friends character and animation 
+this cute little desktop friend it wanders around the screen, when ignored it stops sum time to rest and sleep, we can pet this friend feed it and swing it around the screen and if we right click in the friend it gets pet, it got lots of feature like when we hover the mouse it says hie it reminds us to drink water, reminds us for strech break, says boop randomly, askks us what are we doing randomly and sometimes it tries to catch curosr it tries for sum time if it fcant it says too fast for me if it catches it says gotcha ans this friend also got love meter it doesnt have its ui but it does we can improve the love meter by petting it and by feeding when we swing the ffriend if it says oww love meter is low other wise it will say agaain agaiinn and when we pet if its low it only odes <3 once else multiple times
+
+<img width="348" height="313" alt="Screenshot 2026-12-27 220238" src="https://github.com/user-attachments/assets/1a231294-d36b-4376-9feb-8e2f7a96e428" />
